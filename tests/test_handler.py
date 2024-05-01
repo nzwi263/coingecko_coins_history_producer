@@ -20,9 +20,10 @@ def test_handler_init_producer():
         {
             "body": json.dumps(
                 {
-                    "date": "25-09-2021"
+                    "date": "29-04-2024"
                 }
-            )
+            ),
+            "path": "/producer"
         },
         []
     )

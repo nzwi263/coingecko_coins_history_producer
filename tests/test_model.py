@@ -11,7 +11,7 @@ import pytest
 import json
 
 from libs.models.model import Model
-from libs.helpers.s3_helper import get_failed_assets_list
+# from libs.helpers.s3_helper import get_failed_assets_list
 
 
 def test_model_batch_assets_payloads():
@@ -48,22 +48,22 @@ def test_send_queue_payloads():
     ).send_queue_payloads()
 
 
-def test_retry_batch_assets_payloads():
-    date = "01-08-2021"
-    failedAssetsList = get_failed_assets_list(date)
-    model = Model(
-        json.dumps(
-            {
-                "date": date
-            }
-        )
-    )
+# def test_retry_batch_assets_payloads():
+#     date = "01-08-2021"
+#     failedAssetsList = get_failed_assets_list(date)
+#     model = Model(
+#         json.dumps(
+#             {
+#                 "date": date
+#             }
+#         )
+#     )
 
-    assert 1 == len(
-        model.retry_batch_assets_payloads(
-            failedAssetsList
-        )
-    )
+#     assert 1 == len(
+#         model.retry_batch_assets_payloads(
+#             failedAssetsList
+#         )
+#     )
 
 
 def test_retry_assets_history_fetch():

@@ -4,12 +4,12 @@ configValidationMode: error
 
 provider:
   name: aws
-  runtime: python3.8
+  runtime: python3.11
   timeout: 60
   layers:
-    - arn:aws:lambda:${param:AWS_REGION}:770693421928:layer:Klayers-p38-pandas:6
-    - arn:aws:lambda:${param:AWS_REGION}:770693421928:layer:Klayers-p38-requests:5
-    - arn:aws:lambda:${param:AWS_REGION}:770693421928:layer:Klayers-p38-aws-xray-sdk:7
+    - arn:aws:lambda:${param:AWS_REGION}:770693421928:layer:Klayers-p311-pandas:10
+    - arn:aws:lambda:${param:AWS_REGION}:770693421928:layer:Klayers-p311-requests:7
+    - arn:aws:lambda:${param:AWS_REGION}:770693421928:layer:Klayers-p311-aws-xray-sdk:10
   tracing:
     apiGateway: true
     lambda: true

@@ -1,4 +1,4 @@
-image: amaysim/serverless:3.21.0
+image: amaysim/serverless:3.36.0
 
 stages:
   - deploy
